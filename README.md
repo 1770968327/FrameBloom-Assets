@@ -1,6 +1,12 @@
-# Steam Studio 素材库
+# Steam Studio 下载与素材库
 
-在支持公开下载的 Steam Studio 桌面版中，打开 **素材库 → 云端**。浏览、下载和检查更新均无需 GitHub 账号。
+**[下载 Steam Studio 2.0.0 安装包（Windows x64，57.0 MiB）](https://github.com/1770968327/FrameBloom-Assets/releases/download/studio-v2.0.0/SteamStudio-2.0.0-Setup-x64.exe)**
+
+适用于 Windows 10 / 11 64 位，无需登录 GitHub。 [安装说明](https://github.com/1770968327/FrameBloom-Assets/releases/tag/studio-v2.0.0) · [SHA-256 校验文件](https://github.com/1770968327/FrameBloom-Assets/releases/download/studio-v2.0.0/SHA256SUMS.setup.txt)
+
+## 下载和更新素材
+
+安装后，打开 **素材库 → 云端**。浏览、下载和检查更新均无需 GitHub 账号。
 
 - 选 **按需下载**，按主题或分类预览，勾选需要的素材后下载。
 - 选 **检查全库更新** 查看变化和下载量。**一键下载全库** 会补齐缺失文件并保留本地修改。
@@ -8,6 +14,6 @@
 
 ## 版本与分包
 
-[最新发布](https://github.com/1770968327/FrameBloom-Assets/releases/latest) 提供版本索引、素材清单和预览。部分分包沿用历史版本，建议由桌面端自动匹配下载。
+[最新素材版本](https://github.com/1770968327/FrameBloom-Assets/releases/latest) 提供版本索引、素材清单和预览。部分分包沿用历史版本，建议由桌面端自动匹配下载。
 
-本仓库只提供素材。各作品权利归相应权利人所有，具体使用范围以各自授权条款为准。
+各作品权利归相应权利人所有，具体使用范围以各自授权条款为准。
