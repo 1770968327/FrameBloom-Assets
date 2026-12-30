@@ -1,8 +1,8 @@
 # Steam Studio 下载与素材库
 
-**[下载 Steam Studio 2.0.0 安装包（Windows x64，57.0 MiB）](https://github.com/1770968327/FrameBloom-Assets/releases/download/studio-v2.0.0/SteamStudio-2.0.0-Setup-x64.exe)**
+**[下载 Steam Studio 2.0.1 安装包（Windows x64，56.8 MiB）](https://github.com/1770968327/FrameBloom-Assets/releases/download/studio-v2.0.1/SteamStudio-2.0.1-Setup-x64.exe)**
 
-适用于 Windows 10 / 11 64 位，无需登录 GitHub。 [安装说明](https://github.com/1770968327/FrameBloom-Assets/releases/tag/studio-v2.0.0) · [SHA-256 校验文件](https://github.com/1770968327/FrameBloom-Assets/releases/download/studio-v2.0.0/SHA256SUMS.setup.txt)
+适用于 Windows 10 / 11 64 位，无需登录 GitHub。 [安装说明](https://github.com/1770968327/FrameBloom-Assets/releases/tag/studio-v2.0.1) · [SHA-256 校验文件](https://github.com/1770968327/FrameBloom-Assets/releases/download/studio-v2.0.1/SHA256SUMS.setup.txt)
 
 ## 下载和更新素材
 
